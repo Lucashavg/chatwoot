@@ -8,7 +8,7 @@ The main ChatMoveisValcenter repository (compose, app, infra) is at <https://git
 
 | Branch | Base | What it changes |
 | --- | --- | --- |
-| `chatcenter/v4.14.0-search` | tag `v4.14.0` (upstream) | Inline conversation search in `app/javascript/dashboard/components/ChatList.vue` (PT-BR) |
+| `chatcenter/v4.14.0-search` | tag `v4.14.0` (upstream) | Inline conversation search in `app/javascript/dashboard/components/ChatList.vue` (PT-BR); **"Gestão de Grupos" sidebar item** — a new account-scoped route (`group_management_index` → `/gestao-grupos`) whose view (`routes/dashboard/group-management/GroupManagementView.vue`) embeds the external group app (`/ext/dashboard-app/groups`) in an iframe, plus the `menuItems` entry in `components-next/sidebar/Sidebar.vue` and the `SIDEBAR.GROUP_MANAGEMENT` i18n key (en + pt_BR) |
 
 Upstream branches (`develop`, `release/*`, etc.) are kept in sync with the original Chatwoot repository and **must not be modified here**.
 
